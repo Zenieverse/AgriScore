@@ -3,6 +3,8 @@ AgriScore — explainable AI credit scoring for farmers: “Instant credit, fair
 
 https://gemini.google.com/share/2feacee3844b
 
+https://poe.com/AgriScore
+
 1. Problem Statement
 Millions of smallholder farmers in India face barriers to formal credit due to long processing times, limited credit history, high documentation costs, and misaligned repayment schedules. AgriScore leverages India’s Agri Stack and alternative data (satellite imagery, rainfall, market signals) to provide instant, AI-powered credit scoring and dynamic risk assessment. The platform automates the end-to-end loan lifecycle, integrates with the wider agricultural ecosystem, and offers farmer-friendly, flexible loan products including group lending support.
 
